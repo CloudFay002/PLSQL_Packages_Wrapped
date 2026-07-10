@@ -1,24 +1,45 @@
-name: Wrap Module
+name: Wrap Oracle Packages
 
 on:
   workflow_dispatch:
+    inputs:
+      module:
+        description: "Select the module to wrap"
+        required: true
+        default: CUSTOMER_MANAGEMENT
+        type: choice
+        options:
+          - CUSTOMER_MANAGEMENT
+          - FINANCE
+          - HR
+          - ALL
 
 jobs:
-
   wrap:
 
-    runs-on: self-hosted
+    runs-on:
+      - self-hosted
 
     steps:
 
-      - name: Checkout
+      - name: Checkout Repository
         uses: actions/checkout@v4
 
       - name: Wrap Packages
-        run: scripts\wrap_packages.bat
+        shell: cmd
+        run: |
+          scripts\wrap_packages.bat "${{ github.event.inputs.module }}"
 
-      - name: Upload Artifact
+      - name: Upload Single Module
+        if: ${{ github.event.inputs.module != 'ALL' }}
         uses: actions/upload-artifact@v4
         with:
-          name: CUSTOMER_MANAGEMENT_RELEASE
+          name: ${{ github.event.inputs.module }}_RELEASE
+          path: release/${{ github.event.inputs.module }}
+
+      - name: Upload Full Release
+        if: ${{ github.event.inputs.module == 'ALL' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: FULL_RELEASE
           path: release
