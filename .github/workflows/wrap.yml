@@ -1,0 +1,24 @@
+name: Wrap Module
+
+on:
+  workflow_dispatch:
+
+jobs:
+
+  wrap:
+
+    runs-on: self-hosted
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Wrap Packages
+        run: scripts\wrap_packages.bat
+
+      - name: Upload Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CUSTOMER_MANAGEMENT_RELEASE
+          path: release
