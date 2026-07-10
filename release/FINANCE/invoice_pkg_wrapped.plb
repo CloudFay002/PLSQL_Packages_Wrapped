@@ -1,0 +1,27 @@
+CREATE OR REPLACE PACKAGE BODY invoice_pkg wrapped 
+a000000
+b2
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+abcd
+b
+15e 128
+58hWVQlK19fqulgPR5JOXE3RX0gwg3mur54VfHSBNGSFecuioqUG3EwfgFgMgJyeQRh9yKhN
+4zCbhpCQSr0iWudClvoMPpHRZUaisLoR/9AMA2RVgfU2zET7oBbwp3Wj1sqynmCwEYyN2y0X
+7QYFwBo3fvcOWHRazBEM5KjPJOFcOmavWcyWLrdRwIPA3kKDQLrVq3FC78OQNcjEI79kKAzn
+7jrkf1AejLScWt5oAMLCFJPerHS+LHDX4FVyBJH2ERGBZLPQfrx1DQRB3oLPeJxCb9CHrTTM
+7g==
+
+/

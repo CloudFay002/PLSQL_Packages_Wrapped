@@ -1,0 +1,9 @@
+Build Started 
+Module : HR 
+======================================= 
+Wrapping employee_pkg.pkb
+SUCCESS
+Wrapping payroll_pkg.pkb
+SUCCESS
+=======================================
+Packages Wrapped : 2

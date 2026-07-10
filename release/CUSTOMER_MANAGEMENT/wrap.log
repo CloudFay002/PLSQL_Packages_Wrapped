@@ -1,0 +1,11 @@
+Build Started 
+Module : CUSTOMER_MANAGEMENT 
+======================================= 
+Wrapping account_pkg.pkb
+SUCCESS
+Wrapping customer_pkg.pkb
+SUCCESS
+Wrapping notification_pkg.pkb
+SUCCESS
+=======================================
+Packages Wrapped : 3
