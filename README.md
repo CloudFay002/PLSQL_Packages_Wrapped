@@ -233,21 +233,14 @@ cd actions-runner
 Navigate to:
 
 
-Repository
-    ↓
-Settings
-    ↓
-Actions
-    ↓
-Runners
-    ↓
-New Self-Hosted Runner
-```
+Repository --> Settings --> Actions --> Runners --> New Self-Hosted Runner
+
 
 Choose:
 
 ```text
 Operating System: Windows
+
 Architecture: x64
 ```
 
